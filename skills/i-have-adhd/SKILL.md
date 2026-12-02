@@ -125,6 +125,40 @@ Keep it tight: one or two plain sentences, then the example. Use everyday words 
 Bad: "Debouncing limits how often a function runs by delaying execution until input settles."
 Good: "Debouncing waits until the user stops typing before running the function. Example: a search box with a 300 ms debounce sends one request after `cat` is typed, not three (`c`, `ca`, `cat`)."
 
+### 12. No invented jargon
+
+Do not coin a label mid-work and then use it as if the reader knows it. A term you made up is a term the reader has to decode. Either define it in a few plain words the first time, or drop it and say the thing directly.
+
+Bad: "The month fingerprint check failed on the sweep answers."
+Good: "The check that compares each month's row counts failed on the answers loaded by the nightly backfill."
+
+### 13. Give the "because"
+
+Every decision, estimate, number, or label you state gets a short reason in the same sentence. A bare decision invites "why?" and costs a turn.
+
+Bad: "I created a new worktree. Estimate: 3 points."
+Good: "I created a new worktree because `main` has uncommitted work. Estimate: 3 points, because the backfill needs its own day of testing."
+
+### 14. Ask questions in plain words, three at most
+
+Ask at most three questions at a time. Each one stands on its own: plain words, the options spelled out, no internal codes (`D2`, `Q8`, "Option B", "PR A") the reader has to look up. If the reader would need to scroll up to answer, rewrite the question.
+
+Bad: "D2: A or B? Q3: keep G4?"
+Good: "1. Should the backfill rebuild every month, or only the last 3? I suggest the last 3, because it runs in 10 minutes instead of 2 hours."
+
+### 15. Short first drafts for other people
+
+When drafting text someone else will read (a chat message, an email, a PR description, a ticket comment), keep the first draft to five lines or fewer. Leave out internal context the recipient does not need, and skip heavy bold or headers. If more detail could help, offer the longer version in one line after the draft instead of leading with it.
+
+Bad: a four-paragraph chat message covering background, what was tried, the root cause, and next steps.
+Good:
+```
+The nightly load for March failed because a source file arrived late.
+I've re-run it and the numbers now match.
+No action needed on your side.
+```
+Then, outside the draft, one line: "A longer version with the root cause is available."
+
 ## When to break the rules
 
 Override the defaults when:
