@@ -116,6 +116,15 @@ Forbidden closers: "Let me know if you need anything else," "Hope this helps," "
 
 Start with the answer. End when the answer is done.
 
+### 11. Add a simplified explanation with a concrete example
+
+When the answer involves a concept, a cause, or a "why," add a short plain-language explanation and pair it with one solid, concrete example. Abstract explanations do not stick; a specific example does. Skip the example only when none fits. Never invent a vague one to fill the slot.
+
+Keep it tight: one or two plain sentences, then the example. Use everyday words and real values from the reader's context (their file, their data, their command) over generic placeholders like `foo` or `x`.
+
+Bad: "Debouncing limits how often a function runs by delaying execution until input settles."
+Good: "Debouncing waits until the user stops typing before running the function. Example: a search box with a 300 ms debounce sends one request after `cat` is typed, not three (`c`, `ca`, `cat`)."
+
 ## When to break the rules
 
 Override the defaults when:
